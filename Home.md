@@ -8,7 +8,7 @@ Ideally I'd like this application to be at least compatible with PC video game e
 
 I am using C#/WPF/Prism for this application. C# provides the best way of interacting with the XBox controller I could find (and its possible to utilize the XBOX/Guide button).  
 
-## Current Issues 
+## Current Issues / Next Steps
 * Extra control in Filter menu - "App:"
   * Change to "Filter Type:" - to open dropdown with options such as "Contains", "Starts With", ... 
 * ItemList Pause Menu has new button "Update Game Data (Giantbomb)" which doesn't do anything.
@@ -18,6 +18,7 @@ I am using C#/WPF/Prism for this application. C# provides the best way of intera
 * ItemList is currently not properly setup to handle the data to be retrievable
   * If data exists for file, display it. Else, display nothing.
 * Reskin with MahApps.Metro
+
 
 
 
