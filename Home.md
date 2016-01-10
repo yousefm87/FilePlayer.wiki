@@ -17,7 +17,7 @@ I am using C#/WPF/Prism for this application. C# provides the best way of intera
     * Save game images in console.filepath + <IMAGES_SUBFOLDER_NAME> for each console
 * ItemList is currently not properly setup to handle the data to be retrievable
   * If data exists for file, display it. Else, display nothing.
-* Reskin with MahApps.Metro
+* Reskin with MahApps.Metro ??
 
 
 
