@@ -4,17 +4,17 @@ Object with one property "consoles" which is an array of objects. Below is an ex
 
 **Example:**
 
-{"consoles": [
-  {
-    "apppath": "F:\\EMU\\Snes9X\\snes9x-x64.exe",
-    "consolename": "Super Nintendo Entertainment System",
-    "extension": "smc",
-    "filespath": "F:\\ROMS\\SNES Roms\\",
-    "titlesubstring": "Snes9X",
-    "maxandfocusscript": "",
-    "arguments":  "-fullscreen"
-  }
-]}
+`{"consoles": [`
+  `{`
+    `"apppath": "F:\\EMU\\Snes9X\\snes9x-x64.exe",`
+    `"consolename": "Super Nintendo Entertainment System",`
+    `"extension": "smc",`
+    `"filespath": "F:\\ROMS\\SNES Roms\\",`
+    `"titlesubstring": "Snes9X",`
+    `"maxandfocusscript": "",`
+    `"arguments":  "-fullscreen"`
+  `}`
+`]}`
 
 
 "apppath" = Full file path to application which will open files of this type
